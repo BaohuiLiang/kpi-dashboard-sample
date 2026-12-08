@@ -91,7 +91,7 @@ During cleaning, `src/build_dashboard.py` drops exact duplicate rows, coerces no
 
 ## Mapping to the target job
 
-This synthetic sample illustrates a lightweight daily KPI reporting workflow for small or mid-sized operations that maintain spreadsheets across departments:
+This sample was built as a portfolio proof for Freelancer job 40853006, "Comprehensive Daily KPI Dashboard". It illustrates a lightweight daily KPI reporting workflow for small or mid-sized operations that maintain spreadsheets across departments:
 
 - **Multi-sheet Excel ingestion:** Consolidates separate sales, operations, finance, and monthly target workbooks without manual copy-paste.
 - **Resilient cleaning:** Automatically absorbs routine spreadsheet defects (duplicate exports, placeholder text like `"n/a"`, and skipped dates) while reporting cleaning counts directly on the dashboard.
